@@ -1,0 +1,53 @@
+name: Refresh public activity
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 19 * * *'
+  push:
+    branches: [main]
+    paths: ['activity.mjs', '.github/workflows/activity.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-activity
+
+jobs:
+  calendar:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v6
+      - name: Read the public contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date weekday contributionCount contributionLevel } }
+                  }
+                }
+              }
+            }' > "$RUNNER_TEMP/calendar.json"
+      - name: Render and publish the calendar on its own branch
+        run: |
+          node activity.mjs < "$RUNNER_TEMP/calendar.json" > "$RUNNER_TEMP/activity.svg"
+          if git ls-remote --exit-code --heads origin activity; then
+            git fetch --depth=1 origin refs/heads/activity
+            git switch -c activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contribution calendar'
+          git push origin HEAD:refs/heads/activity
