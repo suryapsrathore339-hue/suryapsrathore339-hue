@@ -1,4 +1,4 @@
-<img src="./horizon.svg" width="100%" alt="Surya Rathore · Machine learning and computer vision · IIITDM Jabalpur, B.Tech 2029 · Building AURIX in Python">
+<img src="https://raw.githubusercontent.com/suryapsrathore339-hue/suryapsrathore339-hue/5069c6a7fbe944ede931342d6cde94cc2224c299/horizon.svg" width="100%" alt="Surya Rathore · Machine learning and computer vision · IIITDM Jabalpur, B.Tech 2029 · Building AURIX in Python">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kunwar-surya-pratap-singh-rathore-755278385/"><img src="./network.svg" width="18%" alt="LinkedIn"></a> &nbsp;
@@ -6,7 +6,7 @@
   <a href="https://www.codechef.com/users/surya_rebel_09"><img src="./chef.svg" width="25.6%" alt="CodeChef · 3 stars"></a>
 </p>
 
-I study **Smart Manufacturing at IIITDM Jabalpur** and build software with the Electronics and Robotics Society. I like working with speech and video, especially when a speaker switches languages mid-sentence or a moving camera changes the view.
+I study **Smart Manufacturing at IIITDM Jabalpur** and build software with the Electronics and Robotics Society. One problem I’m working on with **AURIX** is getting a voice assistant to follow a command that starts in Hindi and ends in English.
 
 ## Selected projects
 
