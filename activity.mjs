@@ -3,11 +3,14 @@
 import { readFileSync } from 'node:fs';
 const result = JSON.parse(readFileSync(0, 'utf8'));
 const calendar = result.data.user.contributionsCollection.contributionCalendar;
-const days = calendar.weeks.flatMap(w => w.contributionDays);
+// GitHub aligns the year to weeks, so keep its actual date boundaries.
+const today = new Date().toISOString().slice(0,10);
+const days = calendar.weeks.flatMap(w => w.contributionDays).filter(d => d.date <= today);
+console.error('Public contribution window:', days.length, days[0]?.date, days.at(-1)?.date);
 const colors = ['#172d48', '#14578a', '#148ac2', '#15bbcc', '#6bf4e1'];
 const levels = ['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE'];
-if (days.length < 350 || days.length > 367 || !days.every(d =>
-    levels.includes(d.contributionLevel) && Number.isInteger(d.contributionCount) &&
+if (!days.length || calendar.weeks.length > 54 || !Number.isInteger(calendar.totalContributions) || !days.every(d =>
+    Number.isInteger(d.contributionCount) &&
     d.contributionCount >= 0 && /^\d{4}-\d{2}-\d{2}$/.test(d.date))) {
   throw Error('Invalid calendar data. Keeping the last valid graphic.');
 }
@@ -19,7 +22,7 @@ for (const day of days) {
   best = Math.max(best, streak);
 }
 // Leave the current day open until it has ended.
-if (days.at(-1).date === new Date().toISOString().slice(0,10) && streak === 0) streak = previous;
+if (days.at(-1).date === today && streak === 0) streak = previous;
 const stats = [
   [calendar.totalContributions, 'Contributions'],
   [active, 'Active days'],
@@ -27,7 +30,7 @@ const stats = [
   [best, 'Best streak (days)'],
 ];
 const svg = [`<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img">
-<title>Year through ${days.at(-1).date} · ${calendar.totalContributions} contributions on ${active} days</title>
+<title>Contribution window through ${days.at(-1).date} · ${calendar.totalContributions} contributions on ${active} days</title>
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#c4d7eb;font-size:22px}
 .num{font-size:45px;font-weight:700;fill:#f4faff}
 .snake{animation:travel 21s linear infinite;transform:translate(-80px,0)}
@@ -42,7 +45,7 @@ for (let i=0; i<calendar.weeks.length; i++) {
   for (const day of calendar.weeks[i].contributionDays) {
     const x=Math.round(origin+i*step), y=130+day.weekday*21;
     if (!Number.isInteger(day.weekday) || day.weekday<0 || day.weekday>6) throw Error('Invalid weekday');
-    const shade=colors[levels.indexOf(day.contributionLevel)];
+    const shade=colors[levels.indexOf(day.contributionLevel)] ?? colors[day.contributionCount ? 1 : 0];
     svg.push(`<rect x="${x}" y="${y}" width="17" height="17" rx="4" fill="${shade}"/>`);
   }
 }
