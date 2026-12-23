@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/suryapsrathore339-hue/suryapsrathore339-hue/5069c6a7fbe944ede931342d6cde94cc2224c299/horizon.svg" width="100%" alt="Surya Rathore · Machine learning and computer vision · IIITDM Jabalpur, B.Tech 2029 · Building AURIX in Python">
+<img src="https://raw.githubusercontent.com/suryapsrathore339-hue/suryapsrathore339-hue/8542924068069eaae4e7c3211d9789d4fe736949/horizon.svg" width="100%" alt="Surya Rathore · Software engineering, AI and machine learning · Python, C++, open source · IIITDM Jabalpur, B.Tech 2029">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kunwar-surya-pratap-singh-rathore-755278385/"><img src="./network.svg" width="18%" alt="LinkedIn"></a> &nbsp;
@@ -6,7 +6,7 @@
   <a href="https://www.codechef.com/users/surya_rebel_09"><img src="./chef.svg" width="25.6%" alt="CodeChef · 3 stars"></a>
 </p>
 
-I study **Smart Manufacturing at IIITDM Jabalpur** and build software with the Electronics and Robotics Society. One problem I’m working on with **AURIX** is getting a voice assistant to follow a command that starts in Hindi and ends in English.
+I study **Smart Manufacturing at IIITDM Jabalpur** and build software with the Electronics and Robotics Society. I enjoy solving algorithmic problems in C++ and exploring open-source Python libraries. My projects range from tracking camera motion to helping a voice assistant understand Hindi and English.
 
 ## Selected projects
 
@@ -19,15 +19,15 @@ I study **Smart Manufacturing at IIITDM Jabalpur** and build software with the E
   <a href="https://github.com/suryapsrathore339-hue/CareerPilot-AI"><img width="49%" src="./career.svg" alt="CareerPilot AI · Compare a résumé with a job posting and export a PDF report"></a>
 </p>
 
-### Inside AURIX
-
-What should a voice assistant do when it isn't sure what you said? In AURIX, a classifier can **suggest a command**. AURIX checks permissions before a registered handler can run it.
-
-[Explore the code](https://github.com/suryapsrathore339-hue/AURIX-AI-Assistant) · [v0.18.0 tests · 2,187 passed, 3 skipped](https://github.com/suryapsrathore339-hue/AURIX-AI-Assistant/blob/ca389b38fa952c878786aca260d6a89d63363c83/README.md#testing) · [Read the memory benchmarks](https://github.com/suryapsrathore339-hue/AURIX-AI-Assistant/blob/ca389b38fa952c878786aca260d6a89d63363c83/README.md#persistent-memory-performance-v0140)
-
-### Tools I use
+### Skills and tools
 
 <p><img src="https://skillicons.dev/icons?i=python,cpp,pytorch,sklearn,opencv,fastapi,sqlite,git,linux&amp;theme=dark" width="66%" alt="Python, C++, PyTorch, scikit-learn, OpenCV, FastAPI, SQLite, Git and Linux"></p>
+
+- **Problem solving** · Data structures, algorithms and competitive programming in C++
+- **AI and data** · Machine learning, deep learning, computer vision and data analysis with PyTorch, scikit-learn, OpenCV, NumPy and pandas
+- **Backend development** · REST APIs with Python, FastAPI and Pydantic, plus SQL, SQLAlchemy and SQLite
+- **Robotics and automation** · Visual odometry, 3D mapping, speech recognition and desktop automation
+- **Open source** · Investigating issues, running tests with pytest and using Git and GitHub on Linux and Windows
 
 [FastAPI projects](https://github.com/suryapsrathore339-hue/Python-Development-Roadmap/tree/main/02_FastAPI_Backend) · [Machine learning experiments](https://github.com/suryapsrathore339-hue/Python-Development-Roadmap/tree/main/03_Advanced_ML) · [Job Market Analyzer](https://github.com/suryapsrathore339-hue/Job-Market-Analyzer)
 
