@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="352" viewBox="0 0 1200 352" role="img">
-<title>Contribution window through 2026-12-24 · 192 contributions on 107 days</title>
+<title>Contribution window through 2026-12-25 · 193 contributions on 108 days</title>
 <style>text{font-family:Arial,Helvetica,sans-serif;fill:#c4d7eb;font-size:22px}
 .num{font-size:45px;font-weight:700;fill:#f4faff}
 .snake{animation:travel 21s linear infinite;transform:translate(-80px,0)}
 @media(prefers-reduced-motion:reduce){.snake{display:none}}</style>
 <rect width="1200" height="352" rx="19" fill="#0a172a"/>
-<text x="43" y="64" class="num">192</text><text x="43" y="97">Contributions</text>
-<text x="328" y="64" class="num">107</text><text x="328" y="97">Active days</text>
-<text x="613" y="64" class="num">4</text><text x="613" y="97">Current streak (days)</text>
+<text x="43" y="64" class="num">193</text><text x="43" y="97">Contributions</text>
+<text x="328" y="64" class="num">108</text><text x="328" y="97">Active days</text>
+<text x="613" y="64" class="num">1</text><text x="613" y="97">Current streak (days)</text>
 <text x="898" y="64" class="num">23</text><text x="898" y="97">Best streak (days)</text>
 <rect x="42" y="130" width="17" height="17" rx="4" fill="#172d48"/>
 <rect x="42" y="151" width="17" height="17" rx="4" fill="#172d48"/>
@@ -378,6 +378,7 @@
 <rect x="1137" y="172" width="17" height="17" rx="4" fill="#14578a"/>
 <rect x="1137" y="193" width="17" height="17" rx="4" fill="#6bf4e1"/>
 <rect x="1137" y="214" width="17" height="17" rx="4" fill="#172d48"/>
+<rect x="1137" y="235" width="17" height="17" rx="4" fill="#14578a"/>
 <style>@keyframes travel{0.0000%{transform:translate(-150px,201.5px)}7.9690%{transform:translate(50.5px,201.5px)}8.8037%{transform:translate(71.5px,201.5px)}9.6383%{transform:translate(92.5px,201.5px)}10.4730%{transform:translate(113.5px,201.5px)}11.3076%{transform:translate(134.5px,201.5px)}12.1423%{transform:translate(155.5px,201.5px)}12.9769%{transform:translate(176.5px,201.5px)}13.8116%{transform:translate(197.5px,201.5px)}14.6463%{transform:translate(218.5px,201.5px)}15.5207%{transform:translate(240.5px,201.5px)}16.3553%{transform:translate(261.5px,201.5px)}17.1900%{transform:translate(282.5px,201.5px)}18.0246%{transform:translate(303.5px,201.5px)}18.8593%{transform:translate(324.5px,201.5px)}19.6940%{transform:translate(345.5px,201.5px)}20.5286%{transform:translate(366.5px,201.5px)}21.3633%{transform:translate(387.5px,201.5px)}22.1979%{transform:translate(408.5px,201.5px)}23.0326%{transform:translate(429.5px,201.5px)}23.8672%{transform:translate(450.5px,201.5px)}24.7019%{transform:translate(471.5px,201.5px)}25.5366%{transform:translate(492.5px,201.5px)}26.3712%{transform:translate(513.5px,201.5px)}28.8752%{transform:translate(513.5px,138.5px)}29.7099%{transform:translate(534.5px,138.5px)}30.5445%{transform:translate(555.5px,138.5px)}31.3792%{transform:translate(576.5px,138.5px)}32.2138%{transform:translate(597.5px,138.5px)}37.2218%{transform:translate(597.5px,264.5px)}38.0962%{transform:translate(619.5px,264.5px)}42.2695%{transform:translate(619.5px,159.5px)}43.1041%{transform:translate(640.5px,159.5px)}43.9388%{transform:translate(661.5px,159.5px)}44.7734%{transform:translate(661.5px,180.5px)}45.6081%{transform:translate(682.5px,180.5px)}48.9467%{transform:translate(682.5px,264.5px)}49.7814%{transform:translate(703.5px,264.5px)}54.7893%{transform:translate(703.5px,138.5px)}55.6240%{transform:translate(724.5px,138.5px)}56.4587%{transform:translate(745.5px,138.5px)}57.2933%{transform:translate(766.5px,138.5px)}58.1280%{transform:translate(766.5px,159.5px)}58.9626%{transform:translate(787.5px,159.5px)}59.7973%{transform:translate(787.5px,138.5px)}60.6320%{transform:translate(808.5px,138.5px)}61.4666%{transform:translate(808.5px,159.5px)}62.3013%{transform:translate(829.5px,159.5px)}66.4746%{transform:translate(829.5px,264.5px)}67.3092%{transform:translate(850.5px,264.5px)}72.3172%{transform:translate(850.5px,138.5px)}73.1518%{transform:translate(871.5px,138.5px)}73.9865%{transform:translate(892.5px,138.5px)}74.8211%{transform:translate(913.5px,138.5px)}75.6558%{transform:translate(934.5px,138.5px)}76.4905%{transform:translate(955.5px,138.5px)}78.9944%{transform:translate(955.5px,201.5px)}79.8291%{transform:translate(976.5px,201.5px)}80.7035%{transform:translate(998.5px,201.5px)}81.5382%{transform:translate(1019.5px,201.5px)}82.3728%{transform:translate(1040.5px,201.5px)}83.2075%{transform:translate(1061.5px,201.5px)}84.0421%{transform:translate(1082.5px,201.5px)}84.8768%{transform:translate(1082.5px,222.5px)}85.7114%{transform:translate(1103.5px,222.5px)}87.3808%{transform:translate(1103.5px,180.5px)}88.2154%{transform:translate(1124.5px,180.5px)}89.0501%{transform:translate(1145.5px,180.5px)}89.8847%{transform:translate(1145.5px,201.5px)}100.0000%{transform:translate(1400px,201.5px)}}</style>
 <g class="snake" style="animation-delay:-9.099s"><rect x="-4.3" y="-4.3" width="8.6" height="8.6" rx="4" fill="#ef765c"/>
 </g>
@@ -394,7 +395,7 @@
 <g class="snake" style="animation-delay:-10.000s"><rect x="-9.399999999999999" y="-9.399999999999999" width="18.799999999999997" height="18.799999999999997" rx="4" fill="#ffedb1"/>
 <circle cx="4" cy="-4" r="1.85" fill="#071326"/><circle cx="4" cy="4" r="1.85" fill="#071326"/>
 </g>
-<text x="42" y="319">21 Dec 2025 – 24 Dec 2026</text><text x="908" y="319">Less</text>
+<text x="42" y="319">21 Dec 2025 – 25 Dec 2026</text><text x="908" y="319">Less</text>
 <rect x="969" y="302" width="17" height="17" rx="4" fill="#172d48"/>
 <rect x="992" y="302" width="17" height="17" rx="4" fill="#14578a"/>
 <rect x="1015" y="302" width="17" height="17" rx="4" fill="#148ac2"/>
