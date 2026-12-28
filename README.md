@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kunwar-surya-pratap-singh-rathore-755278385/"><img src="./network.svg" width="18%" alt="LinkedIn"></a> &nbsp;
-  <a href="https://leetcode.com/u/surya_rathore/"><img src="./leetcode.svg" width="26.8%" alt="LeetCode · 300+ problems solved"></a> &nbsp;
+  <a href="https://leetcode.com/u/surya_rathore/"><img src="./leetcode.svg" width="26.8%" alt="LeetCode · 330+ problems solved"></a> &nbsp;
   <a href="https://www.codechef.com/users/surya_rebel_09"><img src="./chef.svg" width="25.6%" alt="CodeChef · 3 stars"></a>
 </p>
 
